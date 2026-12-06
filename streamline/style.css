@@ -1,0 +1,18 @@
+/* Streamline pages: one readable column, the app's purple-to-coral gradient as the only accent */
+:root { --bg:#f7f5fb; --fg:#1d1726; --dim:#605870; --rule:#e2dcea; --accent:#7a3fd1; --panel:#efe9f7; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#120d1c; --fg:#ece6f5; --dim:#a79cb8; --rule:#2b2238; --accent:#c49bff; --panel:#1c1529; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:680px; margin:0 auto; padding-block:40px 64px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+.brand { display:flex; align-items:center; gap:12px; margin-bottom:18px; text-decoration:none; color:inherit; }
+.brand img { width:44px; height:44px; }
+.brand span { font-weight:700; font-size:18px; }
+h1 { font-size:clamp(28px,6vw,38px); line-height:1.1; margin:0 0 6px; text-wrap:balance; }
+.meta { color:var(--dim); font-size:14px; margin:0 0 28px; }
+h2 { font-size:19px; margin:0 0 6px; }
+section { border-top:1px solid var(--rule); padding-block:18px 4px; }
+p, ul { margin:0 0 12px; max-width:62ch; }
+ul { padding-left:22px; } li { margin:0 0 4px; }
+.lead { font-size:18px; }
+.panel { background:var(--panel); border-radius:12px; padding:18px 20px; margin-bottom:28px; }
+a { color:var(--accent); text-underline-offset:2px; }
