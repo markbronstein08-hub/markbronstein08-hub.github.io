@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OPTIX Sniper</title>
+<meta name="description" content="OPTIX is a long-range sniper game for iPhone built on real ballistics: bullet drop, air drag and wind.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&display=swap">
+<style>
+  /* Layout: one column; a dark scope-glass hero with the game's amber accent, then a short fact list and links */
+  :root {
+    --bg: #f4f5f1;
+    --fg: #1c1f1a;
+    --dim: #5b6056;
+    --rule: #d6dacf;
+    --hero: #121510;
+    --hero-fg: #e8e6dc;
+    --accent: #9a6a12;
+    --accent-hero: #f0b44c;
+    --display: "Saira Condensed", "Avenir Next Condensed", "Arial Narrow", system-ui, sans-serif;
+    --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121510; --fg: #e8e6dc; --dim: #a3a596; --rule: #2e332a; --hero: #0b0d09; --accent: #f0b44c; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 var(--body); }
+  .wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header { background: var(--hero); color: var(--hero-fg); padding-block: calc(40px + env(safe-area-inset-top, 0px)) 40px; }
+  h1 { font: 700 clamp(48px, 12vw, 88px)/0.95 var(--display); letter-spacing: .02em; margin: 0; text-transform: uppercase; }
+  h1 span { color: var(--accent-hero); }
+  .tag { font: 700 clamp(18px, 4vw, 24px)/1.2 var(--display); letter-spacing: .08em; text-transform: uppercase; color: #a3a596; margin: 10px 0 24px; }
+  .lead { max-width: 58ch; margin: 0 0 24px; }
+  .get { display: inline-block; font: 700 18px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: #121510; background: var(--accent-hero); padding: 14px 20px; border-radius: 8px; text-decoration: none; }
+  .get:focus-visible, a:focus-visible { outline: 2px solid var(--accent-hero); outline-offset: 3px; }
+  figure { margin: 28px 0 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #2e332a; }
+  figcaption { color: #a3a596; font-size: 14px; margin-top: 8px; }
+  main { padding-block: 32px 48px; }
+  h2 { font: 700 22px/1.2 var(--display); letter-spacing: .06em; text-transform: uppercase; margin: 0 0 10px; }
+  ul { margin: 0 0 28px; padding-left: 20px; max-width: 62ch; }
+  li { margin: 0 0 6px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 24px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .links a { color: var(--accent); text-underline-offset: 3px; }
+  footer { color: var(--dim); font-size: 14px; padding-block: 0 32px; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>OPT<span>IX</span></h1>
+      <p class="tag">Realistic long-range sniping · iPhone</p>
+      <p class="lead">Every bullet drops with gravity, slows with air drag and drifts in the wind. Read the range, hold over with the mil dots and lead moving targets across 360 missions.</p>
+      <a class="get" href="https://apps.apple.com/app/id6842883745">Get it on the App Store</a>
+      <figure>
+        <img src="optix-port.jpg" width="1400" height="644" alt="OPTIX scope view over the Port map, with containers, cranes and target markers">
+        <figcaption>The Port, one of four maps.</figcaption>
+      </figure>
+    </div>
+  </header>
+  <main class="wrap">
+    <h2>In the game</h2>
+    <ul>
+      <li>360 missions across three campaigns: Town, Old Town, the desert Outpost and the Port</li>
+      <li>Assassinations, stealth, Hold the Line sieges, Overwatch escorts, convoys, sniper duels and rooftop hunts</li>
+      <li>12 rifles with suppressors, muzzle brakes, bipods and other attachments</li>
+      <li>Camo that really hides you, thermal scope, bullet cam, night and sandstorms</li>
+      <li>Free with ads; a one-time purchase turns off the banner and between-mission ads. Plays offline.</li>
+    </ul>
+    <div class="links">
+      <a href="https://apps.apple.com/app/id6842883745">App Store</a>
+      <a href="https://claude.ai/artifact/PWDF5xRUqQeAv21EeJ4V6F">Support</a>
+      <a href="https://claude.ai/artifact/2zFgNJ9B6vPLWUT4mRXgra">Privacy policy</a>
+    </div>
+  </main>
+  <footer class="wrap">© 2026 OPTIX</footer>
+</body>
+</html>
