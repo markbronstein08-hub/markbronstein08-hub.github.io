@@ -1,0 +1,18 @@
+/* IB Study pages: one readable column, the logo teal as the only accent */
+:root { --bg:#f8f7f3; --fg:#14232b; --dim:#55666e; --rule:#dde3e3; --accent:#0f6f86; --panel:#eaf2f3; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0d1619; --fg:#e7eff0; --dim:#9aaeb3; --rule:#22333a; --accent:#5cc3d9; --panel:#142227; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:680px; margin:0 auto; padding-block:40px 64px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+.brand { display:flex; align-items:center; gap:12px; margin-bottom:18px; text-decoration:none; color:inherit; }
+.brand img { width:44px; height:44px; }
+.brand span { font-weight:700; font-size:18px; }
+h1 { font-size:clamp(28px,6vw,38px); line-height:1.1; margin:0 0 6px; text-wrap:balance; }
+.meta { color:var(--dim); font-size:14px; margin:0 0 28px; }
+h2 { font-size:19px; margin:0 0 6px; }
+section { border-top:1px solid var(--rule); padding-block:18px 4px; }
+p, ul { margin:0 0 12px; max-width:62ch; }
+ul { padding-left:22px; } li { margin:0 0 4px; }
+.lead { font-size:18px; }
+.panel { background:var(--panel); border-radius:12px; padding:18px 20px; margin-bottom:28px; }
+a { color:var(--accent); text-underline-offset:2px; }
